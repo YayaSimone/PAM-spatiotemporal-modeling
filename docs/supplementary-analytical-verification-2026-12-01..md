@@ -229,7 +229,7 @@ All values below were obtained from the production system under the verified par
 | $\sigma$ (central finite difference, $h=5\times10^{-8}$) | $-0.05370131$ | Supplementary verification |
 | $\sigma$ (variational equation) | $-0.05370131$ | Supplementary verification |
 | $\lvert\sigma_\text{var}-\sigma_\text{FD}\rvert$ | $8.739363\times 10^{-10}$ | Direct comparison |
-| $c$ (analytical, $\nabla g\cdot(J\mathbf{F})$) | $0.00406305$ | Supplementary verification |
+| Analytical curvature ($c$) | $0.00406305$ | Supplementary verification |
 | $c$ (central FD in time, $dt=10^{-5}$) | $0.00406369$ | Supplementary verification |
 | Predicted prefactor $C=2\sqrt{-2\sigma/c}$ (analytic $c$) | $10.282803$ | Derived from above |
 | Archived numerical scaling coefficient | $10.2828$ | Prior numerical campaign (reported to this precision) |
